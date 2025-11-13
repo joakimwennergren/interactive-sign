@@ -1,0 +1,57 @@
+<screen>
+	<styles>
+		<style name="style_light" bg_color="#accent2_50_light" />
+		<style name="style_dark" bg_color="#accent2_50_dark" />
+	</styles>
+	<view flex_flow="column" style_bg_image_src="afry_background">
+		<lv_label
+			text="Joakim Wennergren"
+			width="100%"
+			style_text_font="campton_neue_64"
+			style_text_color="0xffffff"
+			style_margin_left="20"
+			style_margin_top="20"
+		/>
+		<lv_label
+			text="+46 73 77 444 27"
+			width="100%"
+			style_text_font="campton_neue_36"
+			style_text_color="0xffffff"
+			style_margin_left="20"
+			style_margin_top="-10"
+		/>
+		<lv_label
+			text="joakim.wennergren@afry.com"
+			width="100%"
+			style_text_font="campton_neue_36"
+			style_text_color="0xffffff"
+			style_margin_left="20"
+			style_margin_top="-5"
+		/>
+		<lv_label
+			text="Närmsta chef: Annica Magnusson"
+			width="100%"
+			style_text_font="campton_neue_36"
+			style_text_color="0xffffff"
+			style_margin_left="20"
+			style_margin_top="-5"
+		/>
+		<lv_label
+			text="DS West 3"
+			width="100%"
+			style_text_font="campton_neue_36"
+			style_text_color="0xffffff"
+			style_margin_left="20"
+			style_margin_top="-5"
+		/>
+		<lv_label
+			text="6A32"
+			width="100%"
+			style_text_font="campton_neue_36"
+			style_text_color="0xffffff"
+			style_margin_left="20"
+			style_margin_top="-5"
+		/>
+		<button label="Upptagen i ett möte" width="content" style_margin_left="610" style_margin_top="150" />
+	</view>
+</screen>

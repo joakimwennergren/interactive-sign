@@ -1,0 +1,55 @@
+<globals>
+	<api>
+		<!-- Add <enumdefs> here -->
+	</api>
+
+	<consts>
+		<int name="unit_sm" value="6" />
+		<int name="unit_md" value="12" />
+		<int name="unit_lg" value="18" />
+		<int name="unit_xl" value="24" />
+		<percentage name="opa_muted" value="20%" />
+
+		<color name="light" value="0xffffff" />
+		<color name="dark" value="0x0e0e0e" />
+		<color name="surface_primary_light" value="0x0e0e0e" />
+		<color name="text_on_surface_primary_light" value="0xffffff" />
+		<color name="surface_primary_dark" value="0xffffff" />
+		<color name="text_on_surface_primary_dark" value="0x0e0e0e" />
+		<color name="bg_primary_light" value="0xffffff" />
+		<color name="bg_primary_dark" value="0x0e0e0e" />
+		<color name="bg_secondary_light" value="0xf0f0f0" />
+		<color name="bg_secondary_dark" value="0x373130" />
+		<color name="bg_tertiary_light" value="0xf0f0f0" />
+		<color name="bg_tertiary_dark" value="0x373130" />
+		<color name="accent1_light" value="0xAF4ADE" />
+		<color name="accent1_dark" value="0xAF4ADE" />
+		<color name="accent1_50_light" value="0xD2B1F6" />
+		<color name="accent1_50_dark" value="0x7E4CB7" />
+		<color name="accent2_light" value="0xe9deaf" />
+		<color name="accent2_dark" value="0x887A3D" />
+		<color name="accent2_50_light" value="0xf3f0e7" />
+		<color name="accent2_50_dark" value="0x4A473E" />
+	</consts>
+
+	<styles>
+		<style name="style_disabled" opa_layered="60%" />
+		<style name="style_reset" width="content" height="content" bg_opa="0" border_width="0" radius="0" pad_all="0" />
+		<style name="figma_import_test" figma_node_id="24:32" width="24" height="24" />
+	</styles>
+
+	<subjects>
+		<int name="dark_theme" value="0" help="0:light 1:dark" />
+	</subjects>
+
+	<images>
+		<file name="afry_background" src_path="images/afry_background.png" />
+		<file name="information" src_path="images/information.png" />
+	</images>
+
+	<fonts>
+		<tiny_ttf name="campton_neue_64" size="64" as_file="true" src_path="fonts/AbhayaLibre-Regular.ttf" />
+		<tiny_ttf name="campton_neue_36" size="24" as_file="true" src_path="fonts/AbhayaLibre-Regular.ttf" />
+		<tiny_ttf name="campton_neue_18" size="18" as_file="true" src_path="fonts/AbhayaLibre-Regular.ttf" />
+	</fonts>
+</globals>

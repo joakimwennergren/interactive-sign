@@ -1,0 +1,9 @@
+<screen>
+	<styles>
+		<style name="style_light" bg_color="#accent2_50_light" />
+		<style name="style_dark" bg_color="#accent2_50_dark" />
+	</styles>
+	<view flex_flow="column" style_bg_image_src="afry_background">
+		<lv_image src="map" />
+	</view>
+</screen>
